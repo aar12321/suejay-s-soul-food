@@ -1,0 +1,37 @@
+{
+  "business": "SueJay's Soul Food",
+  "vertical": "restaurant",
+  "category": "Restaurant (soul food)",
+  "city": "Albemarle NC",
+  "slug": "suejay-s-soul-food",
+  "art_direction": "Ocean grill seafood; condensed coastal type",
+  "theme_key": "ocean-grill",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#0B1C2C",
+    "paper": "#F4F7FA",
+    "accent": "#0EA5E9",
+    "secondary": "#F97316"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(704) 982-7777",
+    "address": "231 S 1st St, Albemarle 28001",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
